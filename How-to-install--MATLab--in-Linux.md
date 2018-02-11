@@ -13,62 +13,68 @@
  - Linux Ubuntu 16.04 LTS
  - MATLab 2017a linux version  
   
-   경로1: [Matlab R2017a](https://kr.mathworks.com/downloads/web_downloads/download_release?release=R2017a)  / 
-   경로2: [Matlab R2017a GoogleDrive](https://drive.google.com/open?id=0B9hvQueMdS-2ZXNyT2dJZmFZcEU)
+   다운로드경로1: [Matlab R2017a](https://kr.mathworks.com/downloads/web_downloads/download_release?release=R2017a)  / 
+   다운로드경로2: [Matlab R2017a GoogleDrive](https://drive.google.com/open?id=0B9hvQueMdS-2ZXNyT2dJZmFZcEU)
     / 출처:[kimbom.co.kr](http://kimbom.co.kr/linux-matlab/)
 
 ## 2. 설치 
 **1. root 권한 갖기**
 
-   ``` sudo -s ```
+   ``` $ sudo -s ```
 
 **2. Matlab이 설치될 폴더 생성**
 
-   ``` mkdir -p /usr/local/MATLAB/R2017a ```
+   ``` # mkdir -p /usr/local/MATLAB/R2017a ```
 
 **3. iso 마운트 될 폴더를 생성한다.**
 
-   ``` mkdir /media/isoimage ```
+   ``` # mkdir /media/isoimage ```
 
 **4. Add a Loadable Kernel Module and its dependencies to a running Linux system.**
 
-   ``` modprobe loop ```    
+   ``` # modprobe loop ```    
 
 **5. iso 파일을 마운트 한다.**
 
-   ``` mount /(ISO 파일의 위치)/[filename].iso /media/isoimage/ -t iso9660 -o loop ```
+   ``` # mount /(ISO 파일의 위치)/[filename].iso /media/isoimage/ -t iso9660 -o loop ```
 
 **6. 설치 파일 실행**
   
-   ``` cd && sh /media/isoimage/install ``` 
+   ``` # cd && sh /media/isoimage/install ``` 
 
-     * 마운트한 폴더에서 설치 실행시 오류가 발생한다.
+   - 마운트한 폴더에서 설치 실행시 오류가 발생한다.
 
-     ~~` cd /media/isoimage `~~
+     ~~` # cd /media/isoimage `~~
 
-     ~~` ./install `~~
+     ~~` # ./install `~~
 
-     * eXecute 권한이 없을시엔 추가한다. ` chmod +x ./install `
+   - eXecute 권한이 없을시엔 추가한다. ` # chmod +x ./install `
 
 **7. 설치 진행**
      * GUI에 따라 설치를 진행한다.
 
+
+
 **8. 언마운트**
 
-   ``` unmount /media/isoimage ```
+   ``` 
+       # unmount /media/isoimage 
+       # exit
+       $ 
+   ```
    
 **9. 바로가기 생성**
    - 아이콘 다운로드
 
-   ``` sudo wget http://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png -O /usr/share/icons/matlab.png ```
+   ``` $ sudo wget http://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png -O /usr/share/icons/matlab.png ```
 
    - 심볼릭 링크 생성
 
-   ``` sudo ln -s /usr/local/MATLAB/R2017a/bin/matlab /usr/bin ```
+   ``` $ sudo ln -s /usr/local/MATLAB/R2017a/bin/matlab /usr/bin ```
 
    - 바탕화면 바로가기
 
-   ``` sudo vim /usr/share/applications/matlab.desktop ```
+   ``` $ sudo vim /usr/share/applications/matlab.desktop ```
 
    - matlab.desktop 편집 
    ```
@@ -82,6 +88,7 @@
    Categories=Development;IDE;Matlab;
    ```
 
+<---주석!-->
 <!--주석-->
 <!-- 
 ## 라이센스
