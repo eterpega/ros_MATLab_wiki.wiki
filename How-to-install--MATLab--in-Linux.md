@@ -39,13 +39,19 @@
    ``` mount /(ISO 파일의 위치)/[filename].iso /media/isoimage/ -t iso9660 -o loop ```
 
 6. 설치 파일 실행
+  
+   ``` cd && sh /media/isoimage/install ``` 
 
-   ``` cd /media/isoimage ```
-   ``` ./install ```
+  * 마운트한 폴더에서 설치 실행시 오류가 발생한다.
 
-   eXecute 권한이 없을시엔 추가한다. ` chmod +x ./install `
+     ~~` cd /media/isoimage `~~
+
+     ~~` ./install `~~
+
+   * eXecute 권한이 없을시엔 추가한다. ` chmod +x ./install `
 
 7. 설치 진행
+  * GUI에 따라 설치를 진행한다.
 
 8. 언마운트
 
@@ -53,6 +59,7 @@
    
 9. 바로가기 생성
  - 아이콘 다운로드
+
    ``` sudo wget http://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png -O /usr/share/icons/matlab.png ```
 
  - 심볼릭 링크 생성
