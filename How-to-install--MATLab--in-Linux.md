@@ -15,7 +15,8 @@
   
    다운로드경로1: [Matlab R2017a](https://kr.mathworks.com/downloads/web_downloads/download_release?release=R2017a)  / 
    다운로드경로2: [Matlab R2017a GoogleDrive](https://drive.google.com/open?id=0B9hvQueMdS-2ZXNyT2dJZmFZcEU)
-    / 출처:[kimbom.co.kr](http://kimbom.co.kr/linux-matlab/)
+    / 
+출처:[kimbom.co.kr](http://kimbom.co.kr/linux-matlab/)
 
 ## 2. 설치 
 **1. root 권한 갖기**
@@ -56,6 +57,7 @@
 
 
 **8. 언마운트**
+   - ISO 언마운트 & superuser exit
      ``` 
      # unmount /media/isoimage 
      # exit 
@@ -88,7 +90,7 @@
    ```
 
 
-<---주석!-->
+
 ## 3. 주석처리
 <---주석!-->
 
@@ -109,5 +111,8 @@ sudo cp -rf /(libmwservices.so 파일 경로)/libmwservices.so /usr/local/MATLAB
 
 * terminal 명령어 입력 실행
 
-    ``` $ sudo /usr/local/MATLab/R2017b/bin/matlab ```
+    ``` $ sudo /usr/local/MATLab/R2017a/bin/matlab ```
 
+- 초기 실행시 license activation 한다.
+
+    - license file 경로 (/usr/local/MATLAB/R2017a/)
