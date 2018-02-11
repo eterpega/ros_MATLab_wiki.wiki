@@ -15,7 +15,7 @@
   
    경로1: [Matlab R2017a](https://kr.mathworks.com/downloads/web_downloads/download_release?release=R2017a)  / 
    경로2: [Matlab R2017a GoogleDrive](https://drive.google.com/open?id=0B9hvQueMdS-2ZXNyT2dJZmFZcEU)
-    / [출처: http://kimbom.co.kr/linux-matlab/]
+    / 출처:[kimbom.co.kr](http://kimbom.co.kr/linux-matlab/)
 
 ## 2. 설치 
 1. root 권한 갖기 
