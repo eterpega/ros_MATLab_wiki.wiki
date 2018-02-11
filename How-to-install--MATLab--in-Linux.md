@@ -51,13 +51,11 @@
    - eXecute 권한이 없을시엔 추가한다. ` # chmod +x /media/isoimage/install `
 
 **7. 설치 진행**
-
-     - GUI에 따라 설치를 진행한다.
+   - GUI에 따라 설치를 진행한다.
 
 
 
 **8. 언마운트**
-
      ``` 
      # unmount /media/isoimage 
      # exit 
@@ -75,18 +73,11 @@
 
    - 바탕화면 바로가기
 
-   ``` $ sudo vim /usr/share/applications/matlab.desktop ```
+   ``` $ sudo gedit /usr/share/applications/matlab.desktop ```
 
    - matlab.desktop 편집 
    ```
-   [Desktop Entry]
-   Type=Application
-   Name=Matlab
-   Comment=Matlab Development Environment
-   Icon=/opt/matlab.png
-   Exec=matlab
-   Terminal=false
-   Categories=Development;IDE;Matlab;
+  d
    ```
 
 **<---주석!-->**
@@ -96,10 +87,8 @@
 ```
 sudo cp /(MATLab~.lic 파일 경로)/license_standalone.lic /usr/local/MATLAB/
 
-cd /usr/local/MATLAB/R2017a/bin/glnxa64
-sudo rm -rf libmwservices.so
+sudo rm -rf /usr/local/MATLAB/R2017a/bin/glnxa64/libmwservices.so
 
-cd (libmwservices.so 파일 경로)
-sudo cp -rf libmwservices.so /usr/local/MATLAB/R2015a/bin/glnxa64 
+sudo cp -rf /(libmwservices.so 파일 경로)/libmwservices.so /usr/local/MATLAB/R2015a/bin/glnxa64 
 ```
 -->
