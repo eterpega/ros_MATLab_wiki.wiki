@@ -87,10 +87,14 @@
    Categories=Development;IDE;Matlab;
    ```
 
-**<---주석!-->**
+
+<---주석!-->
+## 3. 주석처리
+<---주석!-->
+
 <!--주석-->
 <!-- 
-## 라이센스
+## 3. 라이센스
 ```
 sudo cp /(MATLab~.lic 파일 경로)/license_standalone.lic /usr/local/MATLAB/
 
@@ -99,3 +103,11 @@ sudo rm -rf /usr/local/MATLAB/R2017a/bin/glnxa64/libmwservices.so
 sudo cp -rf /(libmwservices.so 파일 경로)/libmwservices.so /usr/local/MATLAB/R2015a/bin/glnxa64 
 ```
 -->
+
+## 4. 실행
+* Desktop icon 클릭 실행
+
+* terminal 명령어 입력 실행
+
+    ``` $ sudo /usr/local/MATLab/R2017b/bin/matlab ```
+
