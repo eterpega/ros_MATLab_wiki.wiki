@@ -24,7 +24,7 @@
 
 2. Matlab이 설치될 폴더 생성 
 
-   ``` mkdir /usr/local/MATLAB/R2017a ```
+   ``` mkdir -p /usr/local/MATLAB/R2017a ```
 
 3. iso 마운트 될 폴더를 생성한다.
 
