@@ -77,7 +77,14 @@
 
    - matlab.desktop 편집 
    ```
-  d
+   [Desktop Entry]
+   Type=Application
+   Name=Matlab
+   Comment=Matlab Development Environment
+   Icon=/opt/matlab.png
+   Exec=matlab
+   Terminal=false
+   Categories=Development;IDE;Matlab;
    ```
 
 **<---주석!-->**
