@@ -48,7 +48,7 @@
 
      ~~` # ./install `~~
 
-   - eXecute 권한이 없을시엔 추가한다. ` # chmod +x ./install `
+   - eXecute 권한이 없을시엔 추가한다. ` # chmod +x /media/isoimage/install `
 
 **7. 설치 진행**
      * GUI에 따라 설치를 진행한다.
@@ -59,7 +59,7 @@
 
    ``` 
        # unmount /media/isoimage 
-       # exit
+       # exit 
        $ 
    ```
    
@@ -88,7 +88,7 @@
    Categories=Development;IDE;Matlab;
    ```
 
-<---주석!-->
+**<---주석!-->**
 <!--주석-->
 <!-- 
 ## 라이센스
