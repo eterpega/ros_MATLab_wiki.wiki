@@ -51,17 +51,18 @@
    - eXecute 권한이 없을시엔 추가한다. ` # chmod +x /media/isoimage/install `
 
 **7. 설치 진행**
-     * GUI에 따라 설치를 진행한다.
+
+     - GUI에 따라 설치를 진행한다.
 
 
 
 **8. 언마운트**
 
-   ``` 
-       # unmount /media/isoimage 
-       # exit 
-       $ 
-   ```
+     ``` 
+     # unmount /media/isoimage 
+     # exit 
+     $ 
+     ```
    
 **9. 바로가기 생성**
    - 아이콘 다운로드
