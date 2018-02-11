@@ -82,12 +82,16 @@
    Categories=Development;IDE;Matlab;
    ```
 
-
-## etc.,
+<!--주석-->
+<!-- 
+## 라이센스
 ```
-cd /usr/local/MATLAB/R2014a/bin/glnxa64
+sudo cp /(MATLab~.lic 파일 경로)/license_standalone.lic /usr/local/MATLAB/
+
+cd /usr/local/MATLAB/R2017a/bin/glnxa64
 sudo rm -rf libmwservices.so
 
 cd (libmwservices.so 파일 경로)
-sudo cp -rf libmwservices.so /usr/local/MATLAB/R2014a/bin/glnxa64 
+sudo cp -rf libmwservices.so /usr/local/MATLAB/R2015a/bin/glnxa64 
 ```
+-->
