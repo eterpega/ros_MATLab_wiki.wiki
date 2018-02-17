@@ -40,8 +40,8 @@
 [original_image_link](http://images.slideplayer.com/14/4294487/slides/slide_5.jpg)  
 <img src="http://images.slideplayer.com/14/4294487/slides/slide_5.jpg" width="60%">
 
- - LCP(Linear Complementary Problem) Method *[Continuous Contact based]* <== ODE, etc.,
- - Hertz Methtod *[Impact model & penalty based]* <== MBD, FEM, etc.,
+ - **LCP(Linear Complementary Problem) Method** *[Continuous Contact based]* <== ODE, etc.,
+ - **Hertz Methtod** *[Impact model & penalty based]* <== MBD, FEM, etc.,
  - etc.,
 
 Hertz model is an idealized model of material defoamtion and contact forces for spherical surfaces that is often applied as an explicit penalty force. 
