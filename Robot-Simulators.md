@@ -6,6 +6,7 @@
 
 ## 1. 로봇 시뮬레이터 종류
  - ODE(Open Dynamics Engine) 
+ - Mujoco
  - Gazebo [ODE with velocity-based LCP + Bullet Collision + ..] 
  - WeBot
  - RoboticsLab
@@ -40,7 +41,7 @@
 [original_image_link](http://images.slideplayer.com/14/4294487/slides/slide_5.jpg)  
 <img src="http://images.slideplayer.com/14/4294487/slides/slide_5.jpg" width="60%">
 
- - **LCP(Linear Complementary Problem) Method** *[Continuous Contact based]* <== ODE, etc.,
+ - **LCP(Linear Complementary Problem) Method** *[Continuous Contact based]* <== ODE, Mujoco, etc.,
  - **Hertz Methtod** *[Impact model & penalty based]* <== MBD, FEM, etc.,
  - etc.,
 
@@ -49,5 +50,8 @@ LCP attemps to resolve all contact forces simultaneously when collisions are det
 
 
 ---
+
+[ICRA2015] Simulation Tools for Model-Based Robotics: Comparison of Bullet, Havok, MuJoCo, ODE and PhysX  
+<https://homes.cs.washington.edu/~todorov/papers/ErezICRA15.pdf>
 
 
