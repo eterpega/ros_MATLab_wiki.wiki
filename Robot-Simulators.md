@@ -3,6 +3,11 @@
  1. [로봇 시뮬레이터 종류](#1-로봇-시뮬레이터-종류)
  2. [접촉 모델(Contact model)](#2-접촉-모델)
  
+## 로봇 시뮬레이터 구성 요소
+ - Physics engine (Dynamics/Contact/Collision/etc,.)
+ - Interface
+ - Sensors
+ - GUIs
 
 ## 1. 로봇 시뮬레이터 종류
  - ODE(Open Dynamics Engine) (2001~) 
@@ -52,6 +57,9 @@
 
 ---
 **[Additional Readings]**  
+
+[GAZEBO / Willow garage] Extending Open Dynamics Engine for Robotics Simulation    
+<https://pdfs.semanticscholar.org/c00f/2a73816bbd36b304e9ba6a7bcd23cd70d7cf.pdf>
 
 Wikipedia) Contact_mechanics  
 <https://en.wikipedia.org/wiki/Contact_mechanics>
