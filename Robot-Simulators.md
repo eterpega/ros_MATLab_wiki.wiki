@@ -53,18 +53,18 @@ LCP attemps to resolve all contact forces simultaneously when collisions are det
 ---
 **[Additional Readings]**  
 
-Wikipedia) Contact_mechanics
+Wikipedia) Contact_mechanics  
 <https://en.wikipedia.org/wiki/Contact_mechanics>
 
 [ICRA2015] Simulation Tools for Model-Based Robotics: Comparison of Bullet, Havok, MuJoCo, ODE and PhysX  
 <https://homes.cs.washington.edu/~todorov/papers/ErezICRA15.pdf>
 
-Survey of a Multibody dynamics software
+Survey of a Multibody dynamics software  
 <http://www.cs.rpi.edu/~trink/sim_packages.html>
 
-Mujoco(Multi-Joint dynamics with Contact) Overview
+Mujoco(Multi-Joint dynamics with Contact) Overview  
 <http://www.mujoco.org/book/index.html>
 
-[IROS2012]MuJoCo: A physics engine for model-based control
+[IROS2012]MuJoCo: A physics engine for model-based control  
 <https://homes.cs.washington.edu/~todorov/papers/TodorovIROS12.pdf>
 
