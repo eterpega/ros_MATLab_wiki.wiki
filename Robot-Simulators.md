@@ -6,7 +6,7 @@
 
 ## 1. 로봇 시뮬레이터 종류
  - ODE(Open Dynamics Engine) 
- - Gazebo
+ - Gazebo [ODE with velocity-based LCP + Bullet Collision + ..] 
  - WeBot
  - RoboticsLab
  - RecurDyn
@@ -41,8 +41,9 @@
 [link](http://images.slideplayer.com/14/4294487/slides/slide_5.jpg)  
 <img src="http://images.slideplayer.com/14/4294487/slides/slide_5.jpg" width="60%">
 
- - LCP (<==ODE etc.,)
- - Hertz (<==
+ - LCP(Linear Complementary Problem) Method *[Continuous Contact based]* <== ODE, etc.,
+ - Hertz Methtod *[Impact model & penalty based]* <== MBD, FEM, etc.,
+ - etc.,
 
 Hertz model is an idealized model of material defoamtion and contact forces for spherical surfaces that is often applied as an explicit penalty force. 
 LCP attemps to resolve all contact forces simultaneously when collisions are detected. 
