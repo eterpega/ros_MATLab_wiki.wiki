@@ -21,7 +21,8 @@
 | V-Rep | Proprietary/GNU GPL | ODE/Bullet/Vortex/Newton | Linux, macOS, Windows |
 | OpenRAVE | GNU LGPL | ODE/Bullet | Linux, macOS, Windows |
 | OpenHRP | Eclipse | ODE/Internal | Linux, Windows |
-| RoboticsLab |  | | |
+| RoboticsLab | Proprietary | [TBD] | Windows |
+| | | | |
 - <https://en.wikipedia.org/wiki/Robotics_simulator>
 - 
 
