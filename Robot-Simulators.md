@@ -46,8 +46,8 @@
  - **Hertz Methtod** *[Elastic][Impact model & penalty based]* <== MBD, FEM, etc.,
  - etc.,
 
-Hertz model is an idealized model of material defoamtion and contact forces for spherical surfaces that is often applied as an explicit penalty force. 
-LCP attemps to resolve all contact forces simultaneously when collisions are detected. 
+**Hertz** model is an idealized model of material defoamtion and contact forces for spherical surfaces that is often applied as an explicit penalty force.   
+**LCP** attemps to resolve all contact forces simultaneously when collisions are detected. 
 
 
 ---
