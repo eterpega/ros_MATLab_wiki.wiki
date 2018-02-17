@@ -11,8 +11,10 @@
  - Physics engine (Dynamics/Contact/Collision/etc,.)
  - Interface
  - Sensors
- - GUIs
+ - GUIs  
 
+  
+  
 ## Gazebo 물리엔진 구성 요소
   - Open Dynamics Engine  
     - Robotics, gaming <http://bitbucket.org/odedevs/ode>  
@@ -22,6 +24,9 @@
     - Biomechanics, Stanford <http://github.com/simbody/simbody>  
   - DART  
     - Robotics, animation, Georgia Tech <http://github.com/dartsim/dart>  
+
+  
+  
 
 ## 로봇 시뮬레이터 종류
  - ODE(Open Dynamics Engine) (2001~) 
@@ -53,9 +58,9 @@
     - MPL (Mozilla Public License) 
     - etc.,
       
-
-
-
+  
+  
+  
 ## 접촉 모델 
 [Reference] (Springer book) Contact Force Models for Multibody Dynamics  
 [original_image_link](http://images.slideplayer.com/14/4294487/slides/slide_5.jpg)  
@@ -69,6 +74,9 @@
 **LCP** attemps to resolve all contact forces simultaneously when collisions are detected. 
 
 
+  
+  
+  
 ---
 ## **[Additional Readings]**  
 
