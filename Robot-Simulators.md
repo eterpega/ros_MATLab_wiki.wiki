@@ -5,8 +5,8 @@
  
 
 ## 1. 로봇 시뮬레이터 종류
- - ODE(Open Dynamics Engine) 
- - Mujoco
+ - ODE(Open Dynamics Engine) (2001~) 
+ - Mujoco(Multi-Joint dynamics with Contact) (2012~)
  - **Gazebo** [ODE with velocity-based LCP + Bullet Collision + ..] 
  - WeBot
  - RoboticsLab
@@ -24,7 +24,7 @@
 | RoboticsLab | Proprietary | ODE/Bullet/etc | Windows |
 | [TBD] | | | |
 - <https://en.wikipedia.org/wiki/Robotics_simulator>
-- 
+
 
 ### (참고) License  [상세참고](http://blog.naver.com/occidere/220850682345)
     - GNU GPL(General Public License)
@@ -42,7 +42,7 @@
 [original_image_link](http://images.slideplayer.com/14/4294487/slides/slide_5.jpg)  
 <img src="http://images.slideplayer.com/14/4294487/slides/slide_5.jpg" width="60%">
 
- - **LCP(Linear Complementary Problem) Method** *[Rigid][Continuous Contact based]* <== ODE, Mujoco, etc.,
+ - **LCP(Linear Complementary Problem) Method + Lemke's Algorithms** *[Rigid][Continuous Contact based]* <== ODE, Mujoco, etc.,
  - **Hertz Methtod** *[Elastic][Impact model & penalty based]* <== MBD, FEM, etc.,
  - etc.,
 
@@ -51,8 +51,20 @@ LCP attemps to resolve all contact forces simultaneously when collisions are det
 
 
 ---
+**[Additional Readings]**  
+
+Wikipedia) Contact_mechanics
+<https://en.wikipedia.org/wiki/Contact_mechanics>
 
 [ICRA2015] Simulation Tools for Model-Based Robotics: Comparison of Bullet, Havok, MuJoCo, ODE and PhysX  
 <https://homes.cs.washington.edu/~todorov/papers/ErezICRA15.pdf>
 
+Survey of a Multibody dynamics software
+<http://www.cs.rpi.edu/~trink/sim_packages.html>
+
+Mujoco(Multi-Joint dynamics with Contact) Overview
+<http://www.mujoco.org/book/index.html>
+
+[IROS2012]MuJoCo: A physics engine for model-based control
+<https://homes.cs.washington.edu/~todorov/papers/TodorovIROS12.pdf>
 
