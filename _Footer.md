@@ -1,1 +1,1 @@
-[^1]: ttt
+[^1]: Ref1)  (Springer book) Contact Force Models for Multibody Dynamics
