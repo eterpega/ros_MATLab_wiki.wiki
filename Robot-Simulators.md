@@ -14,7 +14,7 @@
  - MSC. ADAMS 
  - etc.,
 
-| Software | Software license | Physics engine | Platforms supported |
+| **Software** | **Software license** | **Physics engine** | **Platforms supported** |
 |------|---|---|---|
 | Gazebo | Apache 2.0 | ODE/Bullet/Simbody/DART | Linux, macOS, Windows |
 | Webot | Non-free | based on ODE | Linux, macOS, Windows |
