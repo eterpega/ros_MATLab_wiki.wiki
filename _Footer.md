@@ -1,1 +1,1 @@
-[^1]: Ref1)  (Springer book) Contact Force Models for Multibody Dynamics
+[^1]: Reference = (Springer book) Contact Force Models for Multibody Dynamics
