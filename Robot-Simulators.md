@@ -35,7 +35,7 @@
 
 
 
-## 2. 접촉 모델[^1]
+## 2. 접촉 모델 [^1]  
 
 [link](http://images.slideplayer.com/14/4294487/slides/slide_5.jpg)  
 <img src="http://images.slideplayer.com/14/4294487/slides/slide_5.jpg" width="60%">
