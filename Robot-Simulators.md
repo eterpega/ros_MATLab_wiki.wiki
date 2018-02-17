@@ -9,6 +9,16 @@
  - Sensors
  - GUIs
 
+## Gazebo 구성요소
+  - Open Dynamics Engine  
+    - Robotics, gaming <http://bitbucket.org/odedevs/ode>  
+  - Bullet  
+    - Gaming, animation, Sony, AMD, Google <http://github.com/bulletphysics/bullet3>  
+  - Simbody  
+    - Biomechanics, Stanford <http://github.com/simbody/simbody>  
+  - DART  
+    - Robotics, animation, Georgia Tech <http://github.com/dartsim/dart>  
+
 ## 1. 로봇 시뮬레이터 종류
  - ODE(Open Dynamics Engine) (2001~) 
  - Mujoco(Multi-Joint dynamics with Contact) (2012~)
