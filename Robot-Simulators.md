@@ -2,7 +2,7 @@
 ## Table Of Contents   
  1. [로봇 시뮬레이터 종류](#1-로봇-시뮬레이터-종류)
  2. [접촉 모델(Contact model)](#2-접촉-모델)
-
+ 
 
 ## 1. 로봇 시뮬레이터 종류
  - ODE(Open Dynamics Engine) 
@@ -42,8 +42,8 @@
 [original_image_link](http://images.slideplayer.com/14/4294487/slides/slide_5.jpg)  
 <img src="http://images.slideplayer.com/14/4294487/slides/slide_5.jpg" width="60%">
 
- - **LCP(Linear Complementary Problem) Method** *[Continuous Contact based]* <== ODE, Mujoco, etc.,
- - **Hertz Methtod** *[Impact model & penalty based]* <== MBD, FEM, etc.,
+ - **LCP(Linear Complementary Problem) Method** *[Rigid][Continuous Contact based]* <== ODE, Mujoco, etc.,
+ - **Hertz Methtod** *[Elastic][Impact model & penalty based]* <== MBD, FEM, etc.,
  - etc.,
 
 Hertz model is an idealized model of material defoamtion and contact forces for spherical surfaces that is often applied as an explicit penalty force. 
