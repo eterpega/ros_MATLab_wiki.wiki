@@ -1,7 +1,8 @@
 # Robot Simulators
 TOC
  1. [로봇 시뮬레이터 종류](#1.로봇시뮬레이터종류)
- 2. [접촉 모델(Contact model)](#2.접촉모델)
+ 2. [접촉 모델(Contact model)](#2접촉 모델)
+
 
 ## 1.로봇 시뮬레이터 종류
  - ODE(Open Dynamics Engine) 
@@ -34,7 +35,7 @@ TOC
 
 
 
-## 2.접촉모델  
+## 2.접촉 모델
    - Ref1)  (Springer book) Contact Force Models for Multibody Dynamics
 
 [link](http://images.slideplayer.com/14/4294487/slides/slide_5.jpg)  
