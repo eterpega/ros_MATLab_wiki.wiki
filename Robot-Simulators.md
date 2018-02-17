@@ -9,7 +9,7 @@
  - Sensors
  - GUIs
 
-## Gazebo 구성요소
+## Gazebo 물리엔진 구성요소
   - Open Dynamics Engine  
     - Robotics, gaming <http://bitbucket.org/odedevs/ode>  
   - Bullet  
@@ -70,6 +70,12 @@
 
 [GAZEBO / Willow garage] Extending Open Dynamics Engine for Robotics Simulation    
 <https://pdfs.semanticscholar.org/c00f/2a73816bbd36b304e9ba6a7bcd23cd70d7cf.pdf>
+
+[ROSCON2014] Comparison of Rigid Body Dynamic Simulators for Robotic Simulation in Gazebo  
+<https://www.osrfoundation.org/wordpress2/wp-content/uploads/2015/04/roscon2014_scpeters.pdf>  
+
+[arXiv 2014] Tools for dynamics simulation of robots: a survey based on user feedback  
+<https://arxiv.org/pdf/1402.7050.pdf>  
 
 Wikipedia) Contact_mechanics  
 <https://en.wikipedia.org/wiki/Contact_mechanics>
