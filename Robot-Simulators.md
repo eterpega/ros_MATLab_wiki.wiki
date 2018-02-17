@@ -1,15 +1,19 @@
 # Robot Simulators
 ## Table Of Contents   
- 1. [로봇 시뮬레이터 종류](#1-로봇-시뮬레이터-종류)
- 2. [접촉 모델(Contact model)](#2-접촉-모델)
- 
+ - [로봇 시뮬레이터 구성 요소](#로봇-시뮬레이터-구성-요소)
+ - [Gazebo 물리엔진 구성요소](#gazebo-물리엔진-구성-요소)
+ - [로봇 시뮬레이터 종류](#로봇-시뮬레이터-종류)
+ - [접촉 모델(Contact model)](#접촉-모델)
+ - [Additional Readings](#additional-readings)   
+
+
 ## 로봇 시뮬레이터 구성 요소
  - Physics engine (Dynamics/Contact/Collision/etc,.)
  - Interface
  - Sensors
  - GUIs
 
-## Gazebo 물리엔진 구성요소
+## Gazebo 물리엔진 구성 요소
   - Open Dynamics Engine  
     - Robotics, gaming <http://bitbucket.org/odedevs/ode>  
   - Bullet  
@@ -19,7 +23,7 @@
   - DART  
     - Robotics, animation, Georgia Tech <http://github.com/dartsim/dart>  
 
-## 1. 로봇 시뮬레이터 종류
+## 로봇 시뮬레이터 종류
  - ODE(Open Dynamics Engine) (2001~) 
  - Mujoco(Multi-Joint dynamics with Contact) (2012~)
  - **Gazebo** [ODE with velocity-based LCP + Bullet Collision + ..] 
@@ -52,7 +56,7 @@
 
 
 
-## 2. 접촉 모델 
+## 접촉 모델 
 [Reference] (Springer book) Contact Force Models for Multibody Dynamics  
 [original_image_link](http://images.slideplayer.com/14/4294487/slides/slide_5.jpg)  
 <img src="http://images.slideplayer.com/14/4294487/slides/slide_5.jpg" width="60%">
@@ -66,7 +70,7 @@
 
 
 ---
-**[Additional Readings]**  
+## **[Additional Readings]**  
 
 [GAZEBO / Willow garage] Extending Open Dynamics Engine for Robotics Simulation    
 <https://pdfs.semanticscholar.org/c00f/2a73816bbd36b304e9ba6a7bcd23cd70d7cf.pdf>
