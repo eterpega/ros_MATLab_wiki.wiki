@@ -7,7 +7,7 @@
 ## 1. 로봇 시뮬레이터 종류
  - ODE(Open Dynamics Engine) 
  - Mujoco
- - Gazebo [ODE with velocity-based LCP + Bullet Collision + ..] 
+ - **Gazebo** [ODE with velocity-based LCP + Bullet Collision + ..] 
  - WeBot
  - RoboticsLab
  - RecurDyn
@@ -21,8 +21,8 @@
 | V-Rep | Proprietary/GNU GPL | ODE/Bullet/Vortex/Newton | Linux, macOS, Windows |
 | OpenRAVE | GNU LGPL | ODE/Bullet | Linux, macOS, Windows |
 | OpenHRP | Eclipse | ODE/Internal | Linux, Windows |
-| RoboticsLab | Proprietary | [TBD] | Windows |
-| | | | |
+| RoboticsLab | Proprietary | ODE/Bullet/etc | Windows |
+| [TBD] | | | |
 - <https://en.wikipedia.org/wiki/Robotics_simulator>
 - 
 
