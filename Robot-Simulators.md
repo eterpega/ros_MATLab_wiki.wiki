@@ -1,7 +1,7 @@
 # Robot Simulators
 TOC
  1. [로봇 시뮬레이터 종류](#1.로봇시뮬레이터종류)
- 2. [접촉 모델(Contact model)](#2접촉 모델)
+ 2. [접촉 모델(Contact model)](#2접촉-모델)
 
 
 ## 1.로봇 시뮬레이터 종류
