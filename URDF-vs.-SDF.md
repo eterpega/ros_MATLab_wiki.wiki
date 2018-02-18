@@ -1,5 +1,6 @@
 ## Table Of Contents   
- - [URDF vs. SDF](#urdf-vs-sdf)  
+ - [URDF vs. SDF](#urdf-vs-sdf)
+ - [xacro](#xacro)  
  - [URDF & SDF structure](#urdf-&-sdf-structure)
  - [](#)
  - [](#)
@@ -8,9 +9,11 @@
 ## URDF vs. SDF  
   * ### URDF(Unified Robot Description Format)
     - An XML format for representing a robot model
-    - [TBD]
-    - [TBD]
-    - 
+    - The description of a robot consists of a set of link (part) elements, and a set of joint elements connecting the links together
+       - description of kinematic and dynamic description of the robot
+       - description of visual representation of the robot
+       - description of collision model of the robot
+       - http://wiki.ros.org/urdf/Examples
 
   * ### SDF(Simulation Description Format)
     - An XML format that describes objects and environments for robot simulators, visualization, and control 
@@ -30,9 +33,120 @@
     - SDF is a complete description for everything from the world level down to the robot level
 
 
+## xacro 
+   - Xacro (XML Macros) 
+      - Xacro 는 XML macro 언어로써, 반복되는 작업을 모듈화하여 재사용성이 용이하도록 도와준다.
+      - http://wiki.ros.org/xacro
+   - example
+      - https://github.com/ros/urdf_tutorial/blob/master/urdf_tutorial/urdf/08-macroed.urdf.xacro
+   - sample
+      ```{.xml}
+      <xacro:macro name="pr2_arm" params="suffix parent reflect">
+        <pr2_upperarm suffix="${suffix}" reflect="${reflect}" parent="${parent}" />
+        <pr2_forearm suffix="${suffix}" reflect="${reflect}" parent="elbow_flex_${suffix}" />
+      </xacro:macro>
+
+      <xacro:pr2_arm suffix="left" reflect="1" parent="torso" />
+      <xacro:pr2_arm suffix="right" reflect="-1" parent="torso" />
+      ```   
+  
+      > original
+      ```
+      <pr2_upperarm suffix="left" reflect="1" parent="torso" />
+      <pr2_forearm suffix="left" reflect="1" parent="elbow_flex_left" />
+      <pr2_upperarm suffix="right" reflect="-1" parent="torso" />
+      <pr2_forearm suffix="right" reflect="-1" parent="elbow_flex_right" />
+      ```
+
+
 ## URDF & SDF structure 
 
   * ### URDF structure
+
+      - 기본 구조  
+      ```
+      <robot>
+        <link>
+          <visual>
+             <origin/>
+             <geometry/>
+             <meterial/>
+          </visual>
+          <inetial>
+             <origin/> 
+             <mass/>
+             <inertia/>
+          </inertial>
+          <collision>
+             <origin/>
+             <geometry/>
+          </collision>
+        </link>
+
+        <joint name=" " type="fixed">
+          <origin/>
+          <parent/>
+          <child/>
+          <axis/>
+          <dynamics>
+             <damping/>
+             <friction/>
+          </dynamics>
+          <limit>
+             <upper/>
+             <lower/>
+             <effort/>
+             <velocity/>
+        </joint>
+        <sensor>
+          <camera>
+             <image>
+                <width/><height/><format/><hfov/><near/><far/>
+             </image>
+          </camera>
+        </sensor>
+      </robot>
+      ```
+
+      <img src="http://wiki.ros.org/urdf/XML/link?action=AttachFile&do=get&target=inertial.png">  
+      <img src="http://wiki.ros.org/urdf/XML/joint?action=AttachFile&do=get&target=joint.png">  
+
+      - link 예제  
+      ```{.xml}
+      <link name="base_link">
+          <visual>
+            <origin rpy="1.57075 0 0" xyz="0 0 0"/>
+            <geometry>
+              <cylinder length="0.6" radius="0.2"/>
+            </geometry>
+            <material name="blue">
+              <color rgba="0 0 .8 1"/>
+            </material>
+          </visual>
+          <collision>
+            <origin rpy="1.57075 0 0" xyz="0 0 0"/>
+            <geometry>
+              <cylinder length="0.6" radius="0.2"/>
+            </geometry>
+          </collision>
+          <inertial>
+            <mass value="10"/>
+            <origin xyz="-0.001201 0.024513 -0.098231" rpy="0 0 0"/>
+            <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+          </inertial>
+        </link>
+      ```
+
+      - joint 예제     
+      ```
+      <joint name="right_gripper_joint" type="revolute">
+          <axis xyz="0 0 -1"/>
+          <limit effort="1000.0" lower="0.0" upper="0.548" velocity="0.5"/>
+          <origin rpy="0 0 0" xyz="0.2 -0.01 0"/>
+          <parent link="gripper_pole"/>
+          <child link="right_gripper"/>
+      </joint>
+      ```
 
   * ### SDF structure  
     - 구성요소 
@@ -53,7 +167,7 @@
          - 'parent' 와 'child' 간의 회전축/이동조인트/고정조인트 등의 구속조건을 제공한다.
          - 'joint limit' 을 통해 조인트의 이동가능 범위를 제한한다.
       - Plugins
-         - 모델을 제어하기 위해 'shared library'를 통해 기능을 부여한다..  
+         - 모델을 제어하기 위해 controller와 'shared library'를 통해 토픽/프레임 등을 공유한다..  
 
 
     - (example) Willowgarage World SDF File   
@@ -100,3 +214,19 @@
          </model>
        </sdf>  
        ```   
+
+
+
+
+---
+
+## Additional Readings
+
+ - URDF XML specifications  
+   http://wiki.ros.org/urdf/XML
+
+ - URDF Tutorials  
+   http://wiki.ros.org/urdf/Tutorials
+
+ - Understanding URDF and XACRO
+   https://ni.www.techfak.uni-bielefeld.de/files/URDF-XACRO.pdf
