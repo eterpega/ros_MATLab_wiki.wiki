@@ -1,6 +1,6 @@
 ## Table Of Contents   
- - [Install Solidworks plugin](#install-solidworks-plugin)
- - [모델 수정 in Solidworks](#모델-수정-in-olidworks)
+ - [Install Solidworks plugin](#install-solidworks-urdf-exporter-plugin)
+ - [모델 수정 in Solidworks](#모델-수정-in-solidworks)
  - [export 파일 및 폴더 확인](#export-파일-및-폴더-확인)
  - [Additional Readings](#additional-readings)   
 
