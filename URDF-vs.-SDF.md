@@ -298,8 +298,8 @@
 
 
 ## URDF-SDF converter
-  - Gazebbo 7.0 이전 버전  ` $ gzsdf print urdfname.urdf > newname.sdf '
-  - Gazebbo 7.0 이전 버전  ` $ gz sdf --print my_urdf.urdf > my_sdf.sdf '   
+  - Gazebbo 7.0 이전 버전  ` $ gzsdf print urdfname.urdf > newname.sdf `
+  - Gazebbo 7.0 이전 버전  ` $ gz sdf --print my_urdf.urdf > my_sdf.sdf `   
   - alt)  ` $ /usr/local/Cellar/gazebo8/8.1.0/bin/gz sdf --convert simple_box.urdf `
 
 ---
