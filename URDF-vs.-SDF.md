@@ -2,8 +2,7 @@
  - [URDF vs. SDF](#urdf-vs-sdf)
  - [xacro](#xacro)  
  - [URDF & SDF structure](#urdf--sdf-structure)
- - [](#)
- - [](#)
+ - [URDF check](#urdf-check)
  - [Additional Readings](#additional-readings)   
 
 ## URDF vs. SDF  
@@ -58,7 +57,7 @@
      > URDF  
      ```
      <?xml version="1.0"?>
-     <robot>
+     <robot name="my_robot">
 
         <link name="link">
           <visual>
@@ -279,7 +278,22 @@
       </model>
       ```   
 
+## URDF Check
+  - 설치  
+    ` sudo apt-get install liburdfdom-tools `
+ 
+  - URDF 문법검사  
+    - 방법1
+      ` $ check_urdf myrobot.urdf `
+    - 방법2
+      ` $ rosrun urdf_parser check_urdf myrobot.urdf `
 
+  - URDF 그래프표시  
+    - 방법1 
+      ` $ urdf_to_graphiz myrobot.urdf `
+      ` $ evince myrobot.pdf `
+    - 방법2
+      ` $ rosrun urdf_parser urdf_to_graphiz brazo.urdf `
 
 ---
 
@@ -290,6 +304,9 @@
 
  - URDF Tutorials  
    http://wiki.ros.org/urdf/Tutorials
+ 
+ - Using a URDF in Gazebo
+   http://gazebosim.org/tutorials/?tut=ros_urdf
 
  - Understanding URDF and XACRO
    https://ni.www.techfak.uni-bielefeld.de/files/URDF-XACRO.pdf
@@ -305,4 +322,13 @@
 
   - blog) Gazebo Mobile 로봇 모델 만들기
    https://opentutorials.org/course/2845/16603
+
+  - Introduction to Robotics with ROS
+   https://u.cs.biu.ac.il/~yehoshr1/89-685/
+
+  - Programming for Robotics Introduction to ROS
+   https://www.ethz.ch/content/dam/ethz/special-interest/mavt/robotics-n-intelligent-systems/rsl-dam/ROS2017/lecture3.pdf
+
+  - ROS lecturenote (urdf sdf) 
+   https://u.cs.biu.ac.il/~yehoshr1/89-685/Fall2015/ROS_Lesson9.pdf
 
