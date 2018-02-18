@@ -1,7 +1,7 @@
 ## Table Of Contents   
  - [URDF vs. SDF](#urdf-vs-sdf)
  - [xacro](#xacro)  
- - [URDF & SDF structure](#urdf-&-sdf-structure)
+ - [URDF & SDF structure](#urdf--sdf-structure)
  - [](#)
  - [](#)
  - [Additional Readings](#additional-readings)   
