@@ -3,6 +3,7 @@
  - [xacro](#xacro)  
  - [URDF & SDF structure](#urdf--sdf-structure)
  - [URDF check](#urdf-check)
+ - [xml-urdf-sdf converter](#xml-urdf-sdf converter)
  - [Additional Readings](#additional-readings)   
 
 ## URDF vs. SDF  
@@ -47,13 +48,11 @@
         - http://gazebosim.org/sdf.html  
 
   * ### URDF vs. SDF
-    - URDF can only specify the kinematic and dynamic properties of a single robot in isolation
-        - URDF can not specify the pose of the robot itself within a world
-        - It cannot specify objects that are not robots, such as lights, heightmaps, etc.
-        - Lacks friction and other properties
-    - SDF is a complete description for everything from the world level down to the robot level
- 
-    - 차이점  
+    - URDF는 하나의 'robot' 모델에 대해 기술하는 포맷이며, 'world'상에서 'robot'의 포즈를 결정 할 수 없는 단점이 있다.  
+      SDF는 'world'상에서 여러개의 'robot' 모델의 포즈를 정의할 수 있을 뿐 만 아니라, 모델간의 'friction' 및 'light', 'heightmaps' 등의 'world'속성 정의도 가능하다.
+
+
+    - 구조적 차이점  
 
      > URDF  
      ```
@@ -296,6 +295,10 @@
       ` $ evince myrobot.pdf `
     - 방법2
       ` $ rosrun urdf_parser urdf_to_graphiz brazo.urdf `
+
+
+## xml-urdf-sdf converter
+  - 
 
 ---
 
