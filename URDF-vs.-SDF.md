@@ -3,7 +3,7 @@
  - [xacro](#xacro)  
  - [URDF & SDF structure](#urdf--sdf-structure)
  - [URDF check](#urdf-check)
- - [urdf-sdf converter](#urdf-sdf converter)
+ - [urdf-sdf converter](#urdf-sdf-converter)
  - [Additional Readings](#additional-readings)   
 
 ## URDF vs. SDF  
