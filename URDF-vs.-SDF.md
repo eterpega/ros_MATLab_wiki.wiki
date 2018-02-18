@@ -175,8 +175,8 @@
       </robot>
       ```
   
-      <img src="http://wiki.ros.org/urdf/XML/link?action=AttachFile&do=get&target=inertial.png">  
-      <img src="http://wiki.ros.org/urdf/XML/joint?action=AttachFile&do=get&target=joint.png">  
+      <img src="http://wiki.ros.org/urdf/XML/link?action=AttachFile&do=get&target=inertial.png" width="70%">  
+      <img src="http://wiki.ros.org/urdf/XML/joint?action=AttachFile&do=get&target=joint.png" width="70%">  
   
       .
       - link 예제  
