@@ -7,6 +7,27 @@
  - [Additional Readings](#additional-readings)   
 
 ## URDF vs. SDF  
+    * 기본 구성요소 
+      - Links
+         - 'Link'는 모델상의 하나의 body의 물리적인 속성을 포함한다.(바퀴,링크,실린더,구 등) 
+            각각의 'link'는 다수의 collision, visual 및 sensor 요소를 하위요소로 가질 수 있다.
+         - Collision : 'collision' 요소는 다른 요소와의 충돌을 체크하기 위한 geometry 요소를 지닌다.
+                       'collision geometry'는 단순형상 혹은 삼각형의 메쉬가 될 수 있다. (*.dae, *.stl)  
+         - Visual : 'visual' 요소는 'link'요소의 시각화를 위해 사용되어 진다. (*.dae, *.stl 지원)
+         - Inertial : 'inertial' 요소는 'link'의 동적 속성을 기술한다. (질량, 회전관성모멘트 등)
+      - Sensor
+         - 'sensor' 요소는 추가된 plugin을 통해 'world'로부터 특정 가상 센서의 데이터를 취득한다.
+      - Joints
+         - 'joint' 요소는 서로다른 두개의 'link'간의 구속관계를 표현한다. 
+         - 'parent' 와 'child' 간의 회전축/이동조인트/고정조인트 등의 구속조건을 제공한다.
+         - 'joint limit' 을 통해 조인트의 이동가능 범위를 제한한다.
+      - Transmission
+         - link와 link간의 연결되는 joint의 감속기를 적용할때 사용한다.
+      - Plugins
+         - 모델을 제어하기 위해 controller와 'shared library'를 통해 토픽/프레임 등을 공유한다..  
+
+
+
   * ### URDF(Unified Robot Description Format)
     - An XML format for representing a robot model
     - The description of a robot consists of a set of link (part) elements, and a set of joint elements connecting the links together
@@ -31,8 +52,54 @@
         - It cannot specify objects that are not robots, such as lights, heightmaps, etc.
         - Lacks friction and other properties
     - SDF is a complete description for everything from the world level down to the robot level
+ 
+    - 차이점  
 
+     > URDF  
+     ```
+     <?xml version="1.0"?>
+     <robot>
 
+        <link name="link">
+          <visual>
+            <origin rpy="1.57075 0 0" xyz="0 0 0"/> 
+          </visual>
+         ...
+        </link>
+
+        <joint name="joint1" type="fixed">
+         ...
+        </joint>
+
+        <plugin filename="libMyPlugin.so" name="my_plugin"/>
+
+    </robot>
+     ```
+
+     > SDF  
+     ```
+     <?xml version="1.0" ?>
+     <sdf version="1.5">
+       <model name="box">
+         <pose>0 0 0.5 0 0 0</pose>
+         <static>false</static>
+
+         <link name="link">
+           <pose>0 0 0 0 0 0</pose>
+           ...
+         </link>
+
+         <joint type="revolute" name="my_joint">
+           ...
+         </joint>
+
+         <plugin filename="libMyPlugin.so" name="my_plugin"/>
+
+       </model>
+     </sdf>
+     ```
+
+    
 ## xacro 
    - Xacro (XML Macros) 
       - Xacro 는 XML macro 언어로써, 반복되는 작업을 모듈화하여 재사용성이 용이하도록 도와준다.
@@ -138,7 +205,7 @@
       ```
 
       - joint 예제     
-      ```
+      ```{.xml}
       <joint name="right_gripper_joint" type="revolute">
           <axis xyz="0 0 -1"/>
           <limit effort="1000.0" lower="0.0" upper="0.548" velocity="0.5"/>
@@ -147,29 +214,17 @@
           <child link="right_gripper"/>
       </joint>
       ```
+    
+      - plugin 예제 
+      ```{.xml}
+      <gazebo>
+        <plugin name="differential_drive_controller" filename="libdiffdrive_plugin.so">
+          ... plugin parameters ...
+        </plugin>
+      </gazebo>
+      ```   
 
   * ### SDF structure  
-    - 구성요소 
-      - Links
-         - 'Link'는 모델상의 하나의 body의 물리적인 속성을 포함한다.(바퀴,링크,실린더,구 등) 
-         - 각각의 'link'는 다수의 collision, visual 및 sensor 요소를 하위요소로 가질 수 있다.
-      - Collision
-         - 'collision' 요소는 다른 요소와의 충돌을 체크하기 위한 geometry 요소를 지닌다.
-         - 'collision geometry'는 단순형상 혹은 삼각형의 메쉬가 될 수 있다. (*.dae, *.stl)  
-      - Visual
-         - 'visual' 요소는 'link'요소의 시각화를 위해 사용되어 진다. (*.dae, *.stl 지원)
-      - Inertial
-         - 'inertial' 요소는 'link'의 동적 속성을 기술한다. (질량, 회전관성모멘트 등)
-      - Sensor
-         - 'sensor' 요소는 추가된 plugin을 통해 'world'로부터 특정 가상 센서의 데이터를 취득한다.
-      - Joints
-         - 'joint' 요소는 서로다른 두개의 'link'간의 구속관계를 표현한다. 
-         - 'parent' 와 'child' 간의 회전축/이동조인트/고정조인트 등의 구속조건을 제공한다.
-         - 'joint limit' 을 통해 조인트의 이동가능 범위를 제한한다.
-      - Plugins
-         - 모델을 제어하기 위해 controller와 'shared library'를 통해 토픽/프레임 등을 공유한다..  
-
-
     - (example) Willowgarage World SDF File   
        ` $ roslaunch gazebo_ros willowgarage_world.launch `  
        ```{.xml}
@@ -215,6 +270,14 @@
        </sdf>  
        ```   
 
+    - plugin 예제  
+      ```{.xml}
+      <model name="your_robot_model">
+        <plugin name="differential_drive_controller" filename="libdiffdrive_plugin.so">
+        ... plugin parameters ...
+        </plugin>
+      </model>
+      ```   
 
 
 
@@ -230,3 +293,16 @@
 
  - Understanding URDF and XACRO
    https://ni.www.techfak.uni-bielefeld.de/files/URDF-XACRO.pdf
+
+ - SDF format
+   http://sdformat.org/spec
+
+ - Using Gazebo plugins with ROS  
+   http://gazebosim.org/tutorials?tut=ros_gzplugins
+
+  - blog) URDF Reference
+   http://enesbot.me/urdf-reference.html
+
+  - blog) Gazebo Mobile 로봇 모델 만들기
+   https://opentutorials.org/course/2845/16603
+
