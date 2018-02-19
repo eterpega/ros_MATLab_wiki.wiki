@@ -40,3 +40,14 @@
 
  - A Design Guide for Proper Exporting from Solidworks for Gazebo Simulation    
    http://blogs.solidworks.com/teacher/wp-content/uploads/sites/3/WPI-Robotics-SolidWorks-to-Gazebo.pdf
+
+ - Install Solidworks URDF exporter  
+   http://wiki.ros.org/sw_urdf_exporter
+
+ - Export a SolidWorks Assembly to URDF  
+   http://wiki.ros.org/sw_urdf_exporter/Tutorials/Export%20an%20Assembly
+
+
+  - sldwks Gazebo plugin  install and documents
+   https://usfirst.collab.net/sf/go/projects.solidworks_robot_exporter/frs.solidworks_gazebo_export_plugin    
+   https://s3.amazonaws.com/screensteps_live/exported/Wpilib/2078/2237/Exporting_overview.pdf?1478643518  
