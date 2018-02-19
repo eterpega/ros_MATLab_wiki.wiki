@@ -8,7 +8,8 @@
    
   * ### 다운로드 및 설치
     - TBD
-    - https://usfirst.collab.net/sf/go/projects.solidworks_robot_exporter/frs.solidworks_gazebo_export_plugin
+    - https://usfirst.collab.net/sf/go/projects.solidworks_robot_exporter/frs.solidworks_gazebo_export_plugin  
+      latest released :  09/01/2015 7:44 PM
 
 
 ## 모델 수정 in Solidworks
