@@ -8,12 +8,6 @@
    
   * ### 다운로드 및 설치
     - TBD
-    - https://usfirst.collab.net/sf/go/projects.solidworks_robot_exporter/frs.solidworks_gazebo_export_plugin  
-      latest released :  09/01/2015 7:44 PM  
-
-      DOC) https://s3.amazonaws.com/screensteps_live/exported/Wpilib/2078/2237/Exporting_overview.pdf?1478643518
-      movie) https://www.youtube.com/watch?v=O_oK98bh5E0
-
 
 ## 모델 수정 in Solidworks
   * ### TBD
@@ -51,3 +45,14 @@
   - sldwks Gazebo plugin  install and documents
    https://usfirst.collab.net/sf/go/projects.solidworks_robot_exporter/frs.solidworks_gazebo_export_plugin    
    https://s3.amazonaws.com/screensteps_live/exported/Wpilib/2078/2237/Exporting_overview.pdf?1478643518  
+
+---
+### Solidworks Gazebo SDF plugin
+ 
+ #### Download   
+    - https://usfirst.collab.net/sf/go/projects.solidworks_robot_exporter/frs.solidworks_gazebo_export_plugin  
+      latest released :  09/01/2015 7:44 PM  
+
+ #### Documents   
+      DOC) https://s3.amazonaws.com/screensteps_live/exported/Wpilib/2078/2237/Exporting_overview.pdf?1478643518
+      movie) https://www.youtube.com/watch?v=O_oK98bh5E0
