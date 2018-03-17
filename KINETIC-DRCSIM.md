@@ -139,3 +139,9 @@ sudo apt-get install -y cmake debhelper                          \
  roslaunch drcsim_gazebo atlas.launch
 ```
 
+
+--------------------------------------------------------------
+
+# KINETIC DRCSIM PACKAGE
+  
+https://github.com/Hurisa/drcsim
