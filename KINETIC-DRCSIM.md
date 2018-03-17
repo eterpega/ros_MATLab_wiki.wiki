@@ -46,7 +46,7 @@ sudo apt-get install -y libtinyxml-dev                 \
                         ros-kinetic-vision-opencv       \
                         ros-kinetic-angles              \
                         ros-kinetic-cv-bridge           \
-                        ros-kinetic-driver-base         \
+
                         ros-kinetic-dynamic-reconfigure \
                         ros-kinetic-geometry-msgs       \
                         ros-kinetic-image-transport     \
@@ -67,13 +67,17 @@ sudo apt-get install -y libtinyxml-dev                 \
                         ros-kinetic-cmake-modules
 ```
 
+xxxx
+                        ros-kinetic-driver-base         \
+
+
 ```
 # Install drcsim's dependencies
 sudo apt-get install -y cmake debhelper                          \
                      ros-kinetic-std-msgs ros-kinetic-common-msgs  \
                      ros-kinetic-image-common ros-kinetic-geometry \
                      ros-kinetic-ros-control                      \
-                     ros-kinetic-geometry-experimental            \
+
                      ros-kinetic-robot-state-publisher            \
                      ros-kinetic-image-pipeline                   \
                      ros-kinetic-image-transport-plugins          \
@@ -82,6 +86,8 @@ sudo apt-get install -y cmake debhelper                          \
                      ros-kinetic-theora-image-transport           \
                      ros-kinetic-laser-assembler
 ```
+
+xxxxx                      ros-kinetic-geometry-experimental            \
 
 
 
