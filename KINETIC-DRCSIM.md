@@ -1,9 +1,9 @@
-# Ubuntu and ROS Kinetic
+## Ubuntu and ROS Kinetic
 
 
-### Here we'll explain how to build drcsim from source. You will need a working installation of gazebo, explained in the previous section.
+#### Here we'll explain how to build drcsim from source. You will need a working installation of gazebo, explained in the previous section.
 
-## 1. Configure your system to install packages from ROS Kinetic. E.g., on xenial:
+### 1. Configure your system to install packages from ROS Kinetic. E.g., on xenial:
 
 ```   
     sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu xenial main" > /etc/apt/sources.list.d/ros-latest.list'
@@ -11,7 +11,7 @@
 ```   
     
 
-## 2. Install compile-time prerequisites:
+### 2. Install compile-time prerequisites:
 
 ```
 sudo apt-get update
@@ -85,7 +85,7 @@ sudo apt-get install -y cmake debhelper                          \
 
 
 
-## 3. Create the catkin workspace Default branches of ros gazebo plugins, osrf-common, sandia-hand and drcsim will be included into the workspace.
+### 3. Create the catkin workspace Default branches of ros gazebo plugins, osrf-common, sandia-hand and drcsim will be included into the workspace.
 
 ```
  # Setup the workspace
@@ -121,7 +121,7 @@ sudo apt-get install -y cmake debhelper                          \
 
 
 
-## 4. Run from the catkin workspace
+### 4. Run from the catkin workspace
 
 ```
  # Source the setup from workspace
