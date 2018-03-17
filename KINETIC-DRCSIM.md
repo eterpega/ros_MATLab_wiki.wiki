@@ -70,7 +70,7 @@ sudo apt-get install -y libtinyxml-dev                 \
 indigo에는 있고 kinetic에는 없다?
 ~~ros-kinetic-driver-base~~
    
-   
+.      
 
 ```
 # Install drcsim's dependencies
