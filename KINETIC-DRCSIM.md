@@ -92,7 +92,7 @@ indigo에는 있고 kinetic에는 없다?
 ~~ros-kinetic-geometry-experimental~~
    
 
-
+.
 
 ### 3. Create the catkin workspace Default branches of ros gazebo plugins, osrf-common, sandia-hand and drcsim will be included into the workspace.
 
