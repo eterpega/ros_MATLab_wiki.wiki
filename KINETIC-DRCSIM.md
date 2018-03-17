@@ -67,9 +67,10 @@ sudo apt-get install -y libtinyxml-dev                 \
                         ros-kinetic-cmake-modules
 ```
 
-xxxx
-                        ros-kinetic-driver-base         \
-
+indigo에는 있고 kinetic에는 없다?
+~~ros-kinetic-driver-base~~
+   
+   
 
 ```
 # Install drcsim's dependencies
@@ -87,7 +88,9 @@ sudo apt-get install -y cmake debhelper                          \
                      ros-kinetic-laser-assembler
 ```
 
-xxxxx                      ros-kinetic-geometry-experimental            \
+indigo에는 있고 kinetic에는 없다?
+~~ros-kinetic-geometry-experimental~~
+   
 
 
 
